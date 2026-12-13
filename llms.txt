@@ -32,6 +32,7 @@ Tools: Python, PyTorch, JAX, TensorFlow, Hugging Face, vLLM, LangGraph, CUDA, Cu
 ## Project pages
 
 - [Footnote: RAG for SEC filings](https://github.com/Nikelroid/footnote-rag): its LangGraph agent is right 85.8% of the time on all 150 FinanceBench questions
+- [Vision-language-action models under reworded instructions](https://github.com/Nikelroid/vla-paraphrase-diagnosis): rewording a task cut success from 94.8% to 64.6% for OpenVLA-OFT and from 97.6% to 72.8% for pi0.5, and fine-tuning on paraphrases reached 86.0% and 87.9% on held-out wordings (matched controls 63.5% and 71.2%)
 - [Low-rank steering for mixture-of-experts LLMs](https://kelidari.com/moe-steering-3d-delta/)
 - [Adversarial co-evolution of RL and LLM agents](https://kelidari.com/adversarial-coevolution/) and its [interactive explorer](https://kelidari.com/adversarial-coevolution/explorer.html)
 - [Language-agnostic speech emotion recognition](https://kelidari.com/linguistic-agnostic-ser/) and its [interactive explorer](https://kelidari.com/linguistic-agnostic-ser/explorer.html)

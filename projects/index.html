@@ -207,9 +207,9 @@
         </article>
 
         <article class="entry">
-          <h3>Paraphrase Failures in Vision-Language-Action Models</h3>
-          <span class="meta">2026 · <span class="spin" aria-hidden="true"></span>in progress</span>
-          <p class="desc">How public VLA checkpoints such as OpenVLA-OFT handle reworded LIBERO-Goal instructions: 4,092 paraphrases, per-step goal checks and gripper contacts, and empty and counterfactual prompt controls. Report in December 2026.</p>
+          <h3><a href="https://github.com/Nikelroid/vla-paraphrase-diagnosis">Vision-Language-Action Models Under Reworded Instructions <span class="arrow" aria-hidden="true">&#8599;</span></a></h3>
+          <span class="meta">2026</span>
+          <p class="desc">How OpenVLA-OFT and &pi;0.5 handle reworded LIBERO-Goal instructions, with the goal of all ten tasks checked at every step. Success fell from 94.8% to 64.6% and from 97.6% to 72.8%, and 58.8% and 82.7% of the failures completed a different task. Fine-tuning on paraphrases reached 86.0% and 87.9% on 430 held-out wordings, against 63.5% and 71.2% for matched controls. I also checked the simulator's success test against my own blind labels, and it agreed on all 200 clips (OpenVLA-OFT only).</p>
           <span class="meta tools">PyTorch · LIBERO · SLURM</span>
         </article>
       </section>
